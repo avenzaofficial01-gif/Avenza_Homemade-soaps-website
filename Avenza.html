@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avenza - Home Made Luxury Soaps</title>
+    <link rel="stylesheet" href="Style.css">
+    
+</head>
+<body>
+    <!-- Logo Section - Black Background -->
+    <div class="logo-section">
+        <img src="img/logo.jpeg" alt="Avenza Logo" class="logo">
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Avenza</h1>
+        <p>Home Made Luxury Soaps</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#payment">Payment</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Slider Section - Enhanced Smooth Sliding -->
+    <section id="home" class="hero">
+        <div class="slider-container">
+            <div class="slider-track" id="sliderTrack">
+                <!-- 12 Glassmorphism Soap Cards - Smooth Continuous Loop -->
+                <div class="soap-card"><img src="img/SOAP  (1).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (2).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (3).jpeg" alt="" width="330px"></div>
+                <div class="soap-card"><img src="img/SOAP  (4).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (5).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (6).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (7).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (8).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (9).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (10).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (11).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP  (12).jpeg" alt="" width="300px"></div>
+                <!-- Duplicate for seamless continuous loop -->
+                <div class="soap-card"><img src="img/SOAP (13).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP (14).jpeg" alt="" width="300px"></div>
+                <div class="soap-card"><img src="img/SOAP (15).jpeg" alt="" width="300px"></div>
+            </div>
+        </div>
+        <div class="hero-text">
+            <h2>Luxury in Every Bar</h2>
+            <p>Discover our premium collection of handcrafted soaps</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products">
+        <h2 style="text-align: center; font-size: 2.5em; margin-bottom: 20px; color: #1a0033;">Our Luxury Soaps</h2>
+        
+        <!-- Soap Search Box -->
+        <div class="soap-search">
+            <input type="text" id="soapSearch" placeholder="🔍 Search soaps (Lavender, Rose, Sandalwood...)">
+        </div>
+        
+        <div class="product-grid" id="productGrid">
+            <div class="product" data-name="Coconut oil soap" data-price="65">
+                <img src="img/display 1.png" alt="Coconut oil">
+                <h3>Coconut Oil Soap</h3>
+                <p class="price">₹65</p>
+                <div class="qty-controls">
+                    <button class="qty-btn" onclick="changeQty(this, -1)">−</button>
+                    <span class="qty-display">1</span>
+                    <button class="qty-btn" onclick="changeQty(this, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-name="Alovera Soap" data-price="65">
+                <img src="img/display 2.png" alt="Alovera Soap">
+                <h3>Alovera Soap</h3>
+                <p class="price">₹65</p>
+                <div class="qty-controls">
+                    <button class="qty-btn" onclick="changeQty(this, -1)">−</button>
+                    <span class="qty-display">1</span>
+                    <button class="qty-btn" onclick="changeQty(this, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-name="Red Sandal Soap" data-price="65">
+                <img src="img/display 3.png" alt="Red Sandal Soap">
+                <h3>Red Sandal Soap</h3>
+                <p class="price">₹65</p>
+                <div class="qty-controls">
+                    <button class="qty-btn" onclick="changeQty(this, -1)">−</button>
+                    <span class="qty-display">1</span>
+                    <button class="qty-btn" onclick="changeQty(this, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-name="Rose Petals Soap" data-price="65">
+                <img src="img/display 4.png" alt="Rose Petals Soap">
+                <h3>Rose Petals Soap</h3>
+                <p class="price">₹65</p>
+                <div class="qty-controls">
+                    <button class="qty-btn" onclick="changeQty(this, -1)">−</button>
+                    <span class="qty-display">1</span>
+                    <button class="qty-btn" onclick="changeQty(this, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-name="Manjistha Soap" data-price="75">
+                <img src="img/display 5.png" alt="Manjistha Soap">
+                <h3>Manjistha Soap</h3>
+                <p class="price">₹75</p>
+                <div class="qty-controls">
+                    <button class="qty-btn" onclick="changeQty(this, -1)">−</button>
+                    <span class="qty-display">1</span>
+                    <button class="qty-btn" onclick="changeQty(this, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Cart -->
+    <div id="cart" class="cart hidden">
+        <h3>🛒 Shopping Cart</h3>
+        <div id="cart-items"></div>
+        <p id="total" style="font-weight: bold; font-size: 1.2em;">Total: ₹0</p>
+        <button class="checkout-btn" onclick="openOrderForm()">Checkout</button>
+    </div>
+
+    <!-- Order Form Modal -->
+    <div id="orderForm" class="order-form">
+        <div class="form-container">
+            <button class="close-form" onclick="closeOrderForm()">✕</button>
+            <h2>Place Your Order</h2>
+            <form id="orderFormElement">
+                <div class="form-group">
+                    <label>Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Items & Qty:</label>
+                    <textarea id="items" readonly placeholder="Your selected items will appear here"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Phone:</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Place:</label>
+                    <input type="text" id="place" required>
+                </div>
+                <div class="form-group">
+                    <label>Pincode:</label>
+                    <input type="text" id="pincode" required>
+                </div>
+                <div class="form-group">
+                    <label>State:</label>
+                    <input type="text" id="state" required>
+                </div>
+                <div class="form-group">
+                    <label>Address:</label>
+                    <textarea id="address" required></textarea>
+                </div>
+                <button type="submit" class="submit-order">Place Order → WhatsApp 8220694769</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <h2 style="font-size: 2.5em; margin-bottom: 40px;">About Avenza</h2>
+        <p>Avenza is a premium handmade soap <strong> brand founded by Vignesh and led by CEO Abisha,</strong> proudly serving customers since 2009. We are dedicated to creating high-quality, home made soaps using only 100% natural ingredients. Our soaps are carefully crafted without any artificial fragrances, artificial colors, or harmful chemicals, making them safe, gentle, and suitable for all skin types, including sensitive skin.</p>
+
+           <p style="margin-top: 30px;">At Avenza, we believe in traditional soap-making methods that preserve the purity and effectiveness of every ingredient. Each soap bar is patiently cured for 35 to 40 days, ensuring long-lasting quality, rich lather, and maximum skin benefits. We use natural oils, herbal extracts, and plant-based ingredients to nourish, hydrate, and protect your skin.</p>
+        <p style="margin-top: 30px;">Our mission is to promote healthy skincare through nature by offering products that are both effective and environmentally friendly. Every Avenza soap reflects our commitment to purity, quality, and trust. With years of experience and passion, we continue to deliver authentic natural skincare solutions that enhance your skin’s natural glow while maintaining the highest standards of craftsmanship and care. <strong>Contact:</strong> 8220694769. <strong>Mail Id:</strong>avenza07@gmail.com</p>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="section feedback">
+        <h2 style="text-align: center; font-size: 2.5em; margin-bottom: 50px; color: #1a0033;">Customer Feedback</h2>
+        <div class="feedback-grid" id="feedback-list"></div>
+        <div class="feedback-form">
+            <h3>Add Your Feedback ⭐</h3>
+            <textarea id="new-feedback" placeholder="Share your experience with Avenza luxury soaps..."></textarea>
+            <div style="margin-bottom: 20px;">
+                <label>Rating:</label>
+                <select id="feedback-stars">
+                    <option value="5">★★★★★ 5 Stars</option>
+                    <option value="4">★★★★☆ 4 Stars</option>
+                    <option value="3">★★★☆☆ 3 Stars</option>
+                    <option value="2">★★☆☆☆ 2 Stars</option>
+                    <option value="1">★☆☆☆☆ 1 Star</option>
+                </select>
+            </div>
+            <button class="submit-feedback" onclick="addFeedback()">Submit Feedback</button>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section id="payment" class="section payment">
+        <h2 style="font-size: 2.5em; margin-bottom: 40px; color: #1a0033;">Payment Details</h2>
+        <div class="payment-info">
+            <h3>Bank Transfer Details</h3>
+            <p><strong>Account Number:</strong> 154302000000459</p>
+            <p><strong>IFSC Code:</strong> IOBA0001543</p>
+            <p><strong>GST Number:</strong></p>
+            <p>Transfer payment & share screenshot on WhatsApp: <a href="tel:8220694769" class="phone-link">82206 94769</a></p>
+        </div>
+    </section>
+
+    <!-- Contact Section - Added Social Media Links -->
+    <section id="contact" class="section contact">
+        <h2 style="font-size: 2.5em; margin-bottom: 40px;">Get In Touch</h2>
+        <p style="font-size: 1.5em;">📞 <a href="tel:8220694769" class="phone-link">82206 94769</a></p>
+        <p>All orders automatically notified to this number</p>
+        
+        <!-- Social Media Links -->
+        <div class="social-links">
+            <a href="https://www.instagram.com/avenza_offical?igsh=MWlsd3B4cXk0Y2hldw==" class="social-link" target="_blank">
+                📸 Instagram <span style="font-size: 0.9em;">@avenza_offical</span>
+            </a>
+            <a href="https://www.facebook.com/share/1b4REg4FPk/" class="social-link" target="_blank">
+                💙 Facebook
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Avenza - Home Made Luxury Soaps. Crafted with ❤️ in Tamil Nadu</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
